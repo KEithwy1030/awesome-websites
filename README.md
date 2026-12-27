@@ -1,29 +1,29 @@
 <div align="center">
-  <img src="assets/hero.svg" width="100%" alt="Awesome Websites — 152 hand-picked sites in 10 categories, curated by @kevxcode. Curated, not exhaustive." />
+  <img src="assets/hero.svg" width="100%" alt="Awesome Websites — 160 hand-picked sites in 10 categories, curated by @kevxcode. Curated, not exhaustive." />
 </div>
 
-A hand-curated directory of **152** useful, inspiring and trustworthy websites for learning, building, creating and exploring — sorted into ten clear categories, every link chosen on purpose.
+A hand-curated directory of **160** useful, inspiring and trustworthy websites for learning, building, creating and exploring — sorted into ten clear categories, every link chosen on purpose.
 
 > [!NOTE]
 > **Curated, not exhaustive.** Every entry was chosen for quality and utility. Sections are sorted alphabetically. Some sites offer optional paid plans or limited free tiers, and every link is direct and non-affiliate.
 
-**Browse online:** [kevxcode.github.io/awesome-websites](https://kevxcode.github.io/awesome-websites/) — a searchable, filterable view of all 152 sites with category filters and instant search. External links are checked weekly by the [Link check](.github/workflows/link-check.yml) workflow.
+**Browse online:** [kevxcode.github.io/awesome-websites](https://kevxcode.github.io/awesome-websites/) — a searchable, filterable view of all 160 sites with category filters and instant search. External links are checked weekly by the [Link check](.github/workflows/link-check.yml) workflow.
 
 ## Contents
 
 | # | Category | What you'll find | Sites |
 | :---: | :--- | :--- | ---: |
-| 01 | [Learning & Research](#learning--research) | Free courses, reference works, and primary sources for curious minds. | 13 |
-| 02 | [Developer Tools & Practice](#developer-tools--practice) | Documentation, playgrounds, and communities for people who build software. | 19 |
-| 03 | [Design, Typography & Visual Assets](#design-typography--visual-assets) | Inspiration, colors, type, icons, and free media for visual work. | 15 |
-| 04 | [AI & Data](#ai--data) | Assistants, learning resources, datasets, and tools for working with models and data. | 14 |
+| 01 | [Learning & Research](#learning--research) | Free courses, reference works, and primary sources for curious minds. | 14 |
+| 02 | [Developer Tools & Practice](#developer-tools--practice) | Documentation, playgrounds, and communities for people who build software. | 20 |
+| 03 | [Design, Typography & Visual Assets](#design-typography--visual-assets) | Inspiration, colors, type, icons, and free media for visual work. | 17 |
+| 04 | [AI & Data](#ai--data) | Assistants, learning resources, datasets, and tools for working with models and data. | 15 |
 | 05 | [Productivity & Collaboration](#productivity--collaboration) | Note-taking, planning, whiteboards, and research organizers. | 16 |
 | 06 | [Privacy & Security](#privacy--security) | Practical tools and trusted guidance for staying safer online. | 12 |
 | 07 | [News, Ideas & Long Reads](#news-ideas--long-reads) | Reporting, analysis, and essays worth making time for. | 19 |
-| 08 | [Utilities & Everyday Tools](#utilities--everyday-tools) | Small browser tools that solve common problems quickly. | 23 |
+| 08 | [Utilities & Everyday Tools](#utilities--everyday-tools) | Small browser tools that solve common problems quickly. | 26 |
 | 09 | [Open Source & Communities](#open-source--communities) | Places to host code, discover projects, and learn from other builders. | 10 |
 | 10 | [Maps, Travel & Exploration](#maps-travel--exploration) | Maps, routes, weather, and guides for navigating the world. | 11 |
-| | **Total** | **Ten categories, one carefully kept list** | **152** |
+| | **Total** | **Ten categories, one carefully kept list** | **160** |
 
 ## Start here
 
@@ -57,6 +57,7 @@ Six places that show what this list is about:
 - **[MIT OpenCourseWare](https://ocw.mit.edu/)** — Free lecture notes, exams, and videos from thousands of MIT courses.
 - **[OpenLearn](https://www.open.edu/openlearn/)** — Free courses and articles from The Open University.
 - **[Our World in Data](https://ourworldindata.org/)** — Research and data visualizations on global issues and long-term trends.
+- **[Pilates vs Yoga](https://pilatesvsyoga.com/)** — Free introductory reference comparing Pilates and yoga by class format, equipment, and typical cost, with a short matching quiz.
 - **[Project Gutenberg](https://www.gutenberg.org/)** — Tens of thousands of free public-domain ebooks for reading and research.
 - **[Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/)** — Peer-reviewed reference articles on philosophy and its history.
 - **[US Soccer Coaching License Pathway Guide](https://soccer-coaching-license-two.vercel.app/)** — Independent guide to U.S. Soccer coaching licenses from Grassroots to Pro, with prerequisites, course length, published host fees, and a next-step finder.
@@ -78,6 +79,7 @@ Six places that show what this list is about:
 - **[freeCodeCamp](https://www.freecodecamp.org/)** — Free interactive lessons, projects, and certifications in programming and computer science.
 - **[GitHub](https://github.com/)** — Code hosting, review, Actions, and collaboration for software projects.
 - **[Hacker News](https://news.ycombinator.com/)** — Tech, startup, and programming discussions from the Y Combinator community.
+- **[HAR File Viewer](https://harfileviewer.com/)** — Free browser tool for opening HTTP Archive files, inspecting request timing, and exporting a redacted copy locally.
 - **[IsDownNow](https://isdownnow.com/)** — Free real-time website and server status checker with a live internet outage map, service status, and 24-hour report history across 3,300+ popular online platforms.
 - **[LeetCode](https://leetcode.com/)** — Algorithm, data-structure, and SQL practice for interviews and contests.
 - **[MDN Web Docs](https://developer.mozilla.org/)** — Reference and guides for HTML, CSS, JavaScript, and web APIs.
@@ -103,6 +105,7 @@ Six places that show what this list is about:
 - **[Fontshare](https://www.fontshare.com/)** — Free, high-quality fonts from the Indian Type Foundry for personal and commercial use.
 - **[Godly](https://godly.website/)** — Curated gallery of bold, modern website design.
 - **[Google Fonts](https://fonts.google.com/)** — Large library of open-source fonts, icons, and font pairing tools.
+- **[HeadBop](https://headbopper.com/)** — Browser editor for beat-synced photo animation with free local vector and video export plus optional credit-based cloud AI.
 - **[Iconify](https://iconify.design/)** — Search and integrate icons from many open-source icon sets.
 - **[Land-book](https://land-book.com/)** — Gallery of polished website landing pages grouped by style and purpose.
 - **[Lucide](https://lucide.dev/)** — Open-source icon library with consistent, customizable symbols.
@@ -110,6 +113,7 @@ Six places that show what this list is about:
 - **[Photopea](https://www.photopea.com/)** — Browser-based raster and vector editor that opens PSD, XD, and Sketch files.
 - **[TinyPNG](https://tinypng.com/)** — Smart lossy compression for PNG, JPEG, and WebP images.
 - **[Unsplash](https://unsplash.com/)** — High-quality photography free to use under the Unsplash License.
+- **[Xmas Backgrounds](https://xmasbackgrounds.com/)** — Free library of seasonal video-call backgrounds with a browser editor for adding a logo before export.
 
 <p align="right"><sub><a href="#contents">↑ Back to contents</a></sub></p>
 
@@ -122,6 +126,7 @@ Six places that show what this list is about:
 - **[Claude](https://claude.ai/)** — Anthropic's AI assistant for writing, analysis, coding, and research.
 - **[Datawrapper](https://www.datawrapper.de/)** — Create responsive charts, maps, and tables without code.
 - **[DeepLearning.AI](https://www.deeplearning.ai/)** — Courses and short programs on machine learning, deep learning, and generative AI.
+- **[Enhance My Photo](https://enhancemyphoto.net/)** — AI photo enhancement tool with before-and-after previews, daily free credits, and optional paid plans.
 - **[fast.ai](https://www.fast.ai/)** — Free, practical deep learning course and research community.
 - **[Google AI Studio](https://aistudio.google.com/)** — Browser-based workspace for prototyping with Gemini models and APIs.
 - **[Google Colab](https://colab.research.google.com/)** — Cloud notebooks with free and paid compute for Python and machine learning.
@@ -213,6 +218,7 @@ Six places that show what this list is about:
 - **[DleCentral](https://dlecentral.com/)** — Curated directory and home to original daily browser puzzle games (word, movie, spy-grid, and emoji dailies) with instant play and no login.
 - **[Free Printer Test Page](https://freeprintertestpage.com/)** — Free browser generator for color, CMYK, and black nozzle-check printer test PDFs in A4 and US Letter with no signup.
 - **[GradeCalculator.top](https://gradecalculator.top/)** — Suite of 26 client-side grade, final exam, curve, and GPA calculators covering weighted and unweighted scales, with no login or cookies.
+- **[Gym Dues Compare](https://gymduescompare.com/)** — Free calculator that compares two gym membership quotes by first-year cost and cost per visit.
 - **[Health Vietnam](https://healthvietnam.com/)** — Free browser-private clinical calculators, 52 evidence-based health quizzes, localized medical methodology guides, and a 134,700+ Vietnam medical facility directory with Zero-PHI guarantees and zero-auth remote MCP.
 - **[Indemnité 2027](https://indemnite2027.com/)** — Free browser-private French severance and rupture conventionnelle net-pay calculator comparing 2026 statutory rules with the PLF 2027 1 PASS social cap, including CSG/CRDS at 9.7%, CGI Art. 80 duodecies exemptions, and Art. 163-0 A quotient tax; MIT-licensed reference formulas.
 - **[IT-Tools](https://it-tools.tech/)** — Open-source collection of handy developer and everyday utilities in the browser.
@@ -220,6 +226,7 @@ Six places that show what this list is about:
 - **[PDF24](https://www.pdf24.org/en/)** — Free browser and desktop tools for merging, converting, and editing PDFs.
 - **[QR Code Monkey](https://www.qrcode-monkey.com/)** — Custom QR code generator with high-resolution export options.
 - **[RandomMovie](https://randommovie.app/)** — Free, no-login random movie and TV picker with genre, decade, and streaming filters, group swipe rooms, and a daily movie quiz.
+- **[Rolo8](https://rolo8.com/)** — Free no-sign-up Magic 8 Ball and decision tool with classic, witty, yes-or-no, and custom answer sets.
 - **[SoundboardTap](https://soundboardtap.com/)** — Free browser soundboard with 376 synthesized Web Audio pads, a custom pad mixer, and 16-bit WAV export without login.
 - **[Speedtest by Ookla](https://www.speedtest.net/)** — Measure internet connection speed, latency, and jitter.
 - **[SpinWheelSocial](https://spinwheelsocial.com/wheel-of-names)** — Free browser wheel spinner for classrooms, team standups, and giveaways with Web Crypto randomness, shareable wheel links, and no sign-up.
@@ -282,4 +289,4 @@ Released under the [MIT License](LICENSE).
 
 Curated and maintained by [@kevxcode](https://github.com/kevxcode).
 
-<div align="center"><sub>152 sites · 10 categories · 0 affiliate links</sub></div>
+<div align="center"><sub>160 sites · 10 categories · 0 affiliate links</sub></div>
