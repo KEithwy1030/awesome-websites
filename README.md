@@ -218,6 +218,7 @@ Six places that show what this list is about:
 - **[DleCentral](https://dlecentral.com/)** — Curated directory and home to original daily browser puzzle games (word, movie, spy-grid, and emoji dailies) with instant play and no login.
 - **[Free Printer Test Page](https://freeprintertestpage.com/)** — Free browser generator for color, CMYK, and black nozzle-check printer test PDFs in A4 and US Letter with no signup.
 - **[GradeCalculator.top](https://gradecalculator.top/)** — Suite of 26 client-side grade, final exam, curve, and GPA calculators covering weighted and unweighted scales, with no login or cookies.
+- **[Gravel Calculator](https://gravel-calculator-six.vercel.app/)** — Free calculator for tons, cubic yards and bags of gravel for a driveway, path, patio or shed base, from area and depth, with no signup.
 - **[Gym Dues Compare](https://gymduescompare.com/)** — Free calculator that compares two gym membership quotes by first-year cost and cost per visit.
 - **[Health Vietnam](https://healthvietnam.com/)** — Free browser-private clinical calculators, 52 evidence-based health quizzes, localized medical methodology guides, and a 134,700+ Vietnam medical facility directory with Zero-PHI guarantees and zero-auth remote MCP.
 - **[Indemnité 2027](https://indemnite2027.com/)** — Free browser-private French severance and rupture conventionnelle net-pay calculator comparing 2026 statutory rules with the PLF 2027 1 PASS social cap, including CSG/CRDS at 9.7%, CGI Art. 80 duodecies exemptions, and Art. 163-0 A quotient tax; MIT-licensed reference formulas.
